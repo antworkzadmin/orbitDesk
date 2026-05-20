@@ -137,6 +137,8 @@ The admin frontend will run on `http://localhost:5174`.
 
 ## 3. Environment Files
 
+For the server, copy `server/.env.example` to `server/.env` and adjust values as needed.
+
 ### `client/.env`
 
 ```env
